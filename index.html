@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TensorGreed: fine-tune models, ship agents, pass certs</title>
+  <meta name="description" content="Three products from TensorGreed. BrewSLM fine-tunes small models on your own GPU, LSquarem puts AI agents into production on your own servers, and CertWarmup gets you ready for exam day.">
+  <link rel="canonical" href="https://www.tensorgreed.com/">
+  <meta name="theme-color" content="#0C0B12">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TensorGreed">
+  <meta property="og:title" content="TensorGreed: fine-tune models, ship agents, pass certs">
+  <meta property="og:description" content="Three products from TensorGreed. Two are open source and run on your own hardware. One gets you ready for exam day.">
+  <meta property="og:url" content="https://www.tensorgreed.com/">
+  <meta property="og:image" content="https://www.tensorgreed.com/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="tensorgreed: Fine-tune the model. Ship the agent. Pass the cert.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TensorGreed: fine-tune models, ship agents, pass certs">
+  <meta name="twitter:description" content="Three products from TensorGreed. Two are open source and run on your own hardware. One gets you ready for exam day.">
+  <meta name="twitter:image" content="https://www.tensorgreed.com/og.png">
+  <meta name="twitter:image:alt" content="tensorgreed: Fine-tune the model. Ship the agent. Pass the cert.">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 1. Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="./" aria-label="tensorgreed home">tensorgreed</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="https://github.com/TensorGreed">GitHub</a></li>
+          <li><a class="btn btn-light btn-sm" href="#start">Get started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 2. Hero -->
+    <section class="hero">
+      <div class="container">
+        <h1>
+          <span>Fine-tune the model.</span>
+          <span>Ship the agent.</span>
+          <span>Pass the cert.</span>
+        </h1>
+        <p class="hero-sub">Three products from TensorGreed. Two are open source and run on your own hardware. One gets you ready for exam day.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#products">See the products</a>
+          <a class="btn btn-outline" href="https://github.com/TensorGreed">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Workflow canvas -->
+    <section class="workflow" aria-labelledby="workflow-title">
+      <div class="container">
+        <h2 id="workflow-title" class="visually-hidden">What each product does, step by step</h2>
+
+        <div class="tabs" role="tablist" aria-label="Workflows">
+          <button class="tab" type="button" role="tab" id="tab-brewslm" aria-controls="flow-brewslm" aria-selected="true" style="--c: var(--brewslm)">Fine-tune a model</button>
+          <button class="tab" type="button" role="tab" id="tab-lsquarem" aria-controls="flow-lsquarem" aria-selected="false" tabindex="-1" style="--c: var(--lsquarem)">Ship an agent</button>
+          <button class="tab" type="button" role="tab" id="tab-certwarmup" aria-controls="flow-certwarmup" aria-selected="false" tabindex="-1" style="--c: var(--certwarmup)">Pass a cert</button>
+        </div>
+
+        <!-- Flow 1: BrewSLM -->
+        <div class="canvas flow" role="tabpanel" id="flow-brewslm" aria-labelledby="tab-brewslm" tabindex="0" style="--c: var(--brewslm)">
+          <ol class="nodes">
+            <li class="node" style="--i: 0"><span class="node-label">input</span><span class="node-title">Your documents</span><span class="node-sub">PDFs, notes, manuals</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 1"><span class="node-label">generate</span><span class="node-title">Q&amp;A + answer key</span><span class="node-sub">Local or cloud model writes the training set</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 2"><span class="node-label">check</span><span class="node-title">Retrieval enough?</span><span class="node-sub">Skip training if RAG already wins</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 3"><span class="node-label">train</span><span class="node-title">LoRA on your GPU</span><span class="node-sub">Verdict against the base model</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 4"><span class="node-label">export</span><span class="node-title">GGUF, ONNX, Docker</span><span class="node-sub">Promote or roll back versions</span></li>
+          </ol>
+          <div class="flow-foot">
+            <p>BrewSLM: from a folder of documents to a small model you can deploy, all on your own GPU.</p>
+            <a class="btn btn-color" href="https://brewslm.com">Open brewslm.com <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+
+        <!-- Flow 2: LSquarem -->
+        <div class="canvas flow" role="tabpanel" id="flow-lsquarem" aria-labelledby="tab-lsquarem" tabindex="0" style="--c: var(--lsquarem)" hidden>
+          <ol class="nodes">
+            <li class="node" style="--i: 0"><span class="node-label">trigger</span><span class="node-title">Webhook</span><span class="node-sub">Signed webhooks</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 1"><span class="node-label">agent</span><span class="node-title">Agent</span><span class="node-sub">Model, memory and tools attached</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 2"><span class="node-label">gateway</span><span class="node-title">MCP gateway</span><span class="node-sub">Allow and deny per tool</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 3"><span class="node-label">approval</span><span class="node-title">Human approval</span><span class="node-sub">Gate the risky calls</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 4"><span class="node-label">audit</span><span class="node-title">Run timeline</span><span class="node-sub">Signed audit bundle</span></li>
+          </ol>
+          <div class="flow-foot">
+            <p>LSquarem: build the agent visually, then run it on your servers with policies, approvals and tests.</p>
+            <a class="btn btn-color" href="https://lsquarem.com">Open lsquarem.com <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+
+        <!-- Flow 3: CertWarmup -->
+        <div class="canvas flow" role="tabpanel" id="flow-certwarmup" aria-labelledby="tab-certwarmup" tabindex="0" style="--c: var(--certwarmup)" hidden>
+          <ol class="nodes">
+            <li class="node" style="--i: 0"><span class="node-label">choose</span><span class="node-title">Pick your exam</span><span class="node-sub">Five live, more planned</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 1"><span class="node-label">practise</span><span class="node-title">Practice by domain</span><span class="node-sub">Every answer explained</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 2"><span class="node-label">mock</span><span class="node-title">Timed mock</span><span class="node-sub">Weighted like the outline</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 3"><span class="node-label">review</span><span class="node-title">Score by domain</span><span class="node-sub">See what you missed</span></li>
+            <li class="connector" aria-hidden="true"></li>
+            <li class="node" style="--i: 4"><span class="node-label">repeat</span><span class="node-title">Flashcards</span><span class="node-sub">Drill the weak spots</span></li>
+          </ol>
+          <div class="flow-foot">
+            <p>CertWarmup: practise the way the exam is weighted, then fix what the review shows you missed.</p>
+            <a class="btn btn-color" href="https://certwarmup.com">Open certwarmup.com <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Stats strip -->
+    <section class="stats" aria-label="TensorGreed in numbers">
+      <div class="container">
+        <ul class="stats-list">
+          <li><span class="stat-num">3</span><span class="stat-label">products, one builder</span></li>
+          <li><span class="stat-num">2</span><span class="stat-label">open-source tools you self-host</span></li>
+          <li><span class="stat-num">5</span><span class="stat-label">certification exams live</span></li>
+          <li><span class="stat-num">709</span><span class="stat-label">practice questions in the bank</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Products -->
+    <section class="section" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <h2 id="products-title" class="section-title">Pick the one you need today</h2>
+        <ul class="cards cards-3">
+          <li>
+            <a class="card product-card" href="https://brewslm.com" style="--c: var(--brewslm)">
+              <span class="name-pill">BrewSLM</span>
+              <h3>Fine-tune a small model on your own documents</h3>
+              <p>Local-first, LoRA by default, for base models up to about 10B parameters. Open source.</p>
+              <span class="card-link">brewslm.com <span aria-hidden="true">&rarr;</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="card product-card" href="https://lsquarem.com" style="--c: var(--lsquarem)">
+              <span class="name-pill">LSquarem</span>
+              <h3>Put AI agents into production on your own servers</h3>
+              <p>Visual studio, MCP gateway, approval gates and replay tests. MIT licensed, nothing hosted.</p>
+              <span class="card-link">lsquarem.com <span aria-hidden="true">&rarr;</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="card product-card" href="https://certwarmup.com" style="--c: var(--certwarmup)">
+              <span class="name-pill">CertWarmup</span>
+              <h3>Warm up before the real exam</h3>
+              <p>Timed mocks for cloud and AI certifications, with every answer explained. Free to start.</p>
+              <span class="card-link">certwarmup.com <span aria-hidden="true">&rarr;</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. How it works -->
+    <section class="section section-how" id="how" aria-labelledby="how-title">
+      <div class="container">
+        <h2 id="how-title" class="section-title">How it works</h2>
+
+        <article class="feature" style="--c: var(--brewslm)">
+          <div class="feature-text">
+            <p class="feature-name">BrewSLM</p>
+            <h3>Know if fine-tuning helps before you burn GPU hours</h3>
+            <p>It first checks whether retrieval alone already does the job. After training, the verdict compares your model to the base on the same held-out rows and shows the noise band, so a lucky run does not pass as a win.</p>
+          </div>
+          <figure class="canvas feature-visual">
+            <p class="mono-label">verdict / same test rows</p>
+            <div class="verdict">
+              <div class="verdict-row">
+                <span class="verdict-name">base</span>
+                <span class="verdict-track"><span class="bar bar-base" style="--w: 50%"></span></span>
+              </div>
+              <div class="verdict-row">
+                <span class="verdict-name">fine-tuned</span>
+                <span class="verdict-track"><span class="bar bar-ft" style="--w: 78%"></span></span>
+              </div>
+              <div class="verdict-row verdict-band-row">
+                <span class="verdict-name">noise band</span>
+                <span class="verdict-track"><span class="band-key"></span></span>
+              </div>
+              <span class="band" aria-hidden="true"></span>
+            </div>
+            <figcaption>Illustrative. Real runs show your own numbers, misses included.</figcaption>
+          </figure>
+        </article>
+
+        <article class="feature feature-reverse" style="--c: var(--lsquarem)">
+          <div class="feature-text">
+            <p class="feature-name">LSquarem</p>
+            <h3>Every tool call has a policy, and a paper trail</h3>
+            <p>Connect MCP servers through one gateway, set allow and deny rules per tool, and put a human approval in front of the risky ones. Golden runs replay in CI, and a failed replay blocks the release.</p>
+          </div>
+          <figure class="canvas feature-visual">
+            <p class="mono-label">tool policies</p>
+            <ul class="rows">
+              <li class="row"><code>search_docs</code><span class="policy" style="--p: var(--lsquarem)"><span aria-hidden="true">&rarr;</span> allow</span></li>
+              <li class="row"><code>send_email</code><span class="policy" style="--p: var(--amber-soft)"><span aria-hidden="true">&rarr;</span> needs approval</span></li>
+              <li class="row"><code>delete_record</code><span class="policy" style="--p: var(--red-soft)"><span aria-hidden="true">&rarr;</span> deny</span></li>
+            </ul>
+            <figcaption>Example tools. Every call lands in a signed audit bundle.</figcaption>
+          </figure>
+        </article>
+
+        <article class="feature" style="--c: var(--certwarmup)">
+          <div class="feature-text">
+            <p class="feature-name">CertWarmup</p>
+            <h3>Mocks shaped like the exam you are about to sit</h3>
+            <p>Full timed mocks are weighted like each exam's outline. Every answer comes with an explanation and a link to the public docs, and the review shows your score by domain.</p>
+          </div>
+          <figure class="canvas feature-visual">
+            <ul class="rows">
+              <li class="row"><span>AWS AI Practitioner <span class="code">(AIF-C01)</span></span><span class="count">196</span></li>
+              <li class="row"><span>AWS Cloud Practitioner <span class="code">(CLF-C02)</span></span><span class="count">107</span></li>
+              <li class="row"><span>Kubernetes and Cloud Native <span class="code">(KCNA)</span></span><span class="count">100</span></li>
+              <li class="row"><span>Model Context Protocol <span class="code">(MCPA)</span></span><span class="count">212</span></li>
+              <li class="row"><span>GitHub Copilot <span class="code">(GH-300)</span></span><span class="count">94</span></li>
+            </ul>
+            <figcaption>Questions per exam.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Courses -->
+    <section class="section" id="courses" aria-labelledby="courses-title">
+      <div class="container">
+        <h2 id="courses-title" class="section-title">The tools are free. Courses are optional.</h2>
+        <ul class="cards cards-2">
+          <li>
+            <!-- TODO_LSQUAREM_UDEMY_URL: replace the href below with the Udemy course URL -->
+            <a class="card course-card" href="TODO_LSQUAREM_UDEMY_URL" style="--c: var(--lsquarem)">
+              <span class="course-eyebrow">Udemy course on LSquarem</span>
+              <h3>Production AI Agents with MCP: tools, approvals and testing</h3>
+              <span class="card-link">View on Udemy <span aria-hidden="true">&rarr;</span></span>
+            </a>
+          </li>
+          <li>
+            <!-- TODO_BREWSLM_UDEMY_URL: replace the href below with the Udemy course URL -->
+            <!-- TODO_BREWSLM_COURSE_TITLE: replace the heading text below with the course title -->
+            <a class="card course-card" href="TODO_BREWSLM_UDEMY_URL" style="--c: var(--brewslm)">
+              <span class="course-eyebrow">Udemy course on BrewSLM</span>
+              <h3>TODO_BREWSLM_COURSE_TITLE</h3>
+              <span class="card-link">View on Udemy <span aria-hidden="true">&rarr;</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 8. Closing band -->
+    <section class="section section-close" id="start" aria-labelledby="start-title">
+      <div class="container">
+        <div class="closing">
+          <h2 id="start-title">Pick one and get started.</h2>
+          <div class="closing-actions">
+            <a class="btn btn-color" href="https://brewslm.com" style="--c: var(--brewslm)">Fine-tune with BrewSLM</a>
+            <a class="btn btn-color" href="https://lsquarem.com" style="--c: var(--lsquarem)">Ship with LSquarem</a>
+            <a class="btn btn-color" href="https://certwarmup.com" style="--c: var(--certwarmup)">Practise on CertWarmup</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>TensorGreed, built by Anurag Jain. CertWarmup is not affiliated with any exam provider.</p>
+      <ul class="footer-links">
+        <li><a href="mailto:contact@tensorgreed.com">contact@tensorgreed.com</a></li>
+        <li><a href="https://github.com/TensorGreed">GitHub</a></li>
+        <!-- TODO_LINKEDIN_URL: replace the href below with the LinkedIn profile or page URL -->
+        <li><a href="TODO_LINKEDIN_URL">LinkedIn</a></li>
+        <li><a href="https://www.instagram.com/tensor.greed">Instagram</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
