@@ -93,7 +93,10 @@
           </ol>
           <div class="flow-foot">
             <p>BrewSLM: from a folder of documents to a small model you can deploy, all on your own GPU.</p>
-            <a class="btn btn-color" href="https://brewslm.com">Open brewslm.com <span aria-hidden="true">&rarr;</span></a>
+            <div class="flow-links">
+              <a class="btn btn-outline" href="https://github.com/TensorGreed/__SLM__">Source on GitHub</a>
+              <a class="btn btn-color" href="https://brewslm.com">Open brewslm.com <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </div>
         </div>
 
@@ -112,7 +115,10 @@
           </ol>
           <div class="flow-foot">
             <p>LSquarem: build the agent visually, then run it on your servers with policies, approvals and tests.</p>
-            <a class="btn btn-color" href="https://lsquarem.com">Open lsquarem.com <span aria-hidden="true">&rarr;</span></a>
+            <div class="flow-links">
+              <a class="btn btn-outline" href="https://github.com/TensorGreed/l2m">Source on GitHub</a>
+              <a class="btn btn-color" href="https://lsquarem.com">Open lsquarem.com <span aria-hidden="true">&rarr;</span></a>
+            </div>
           </div>
         </div>
 
@@ -121,7 +127,7 @@
           <ol class="nodes">
             <li class="node" style="--i: 0"><span class="node-label">choose</span><span class="node-title">Pick your exam</span><span class="node-sub">Five live, more planned</span></li>
             <li class="connector" aria-hidden="true"></li>
-            <li class="node" style="--i: 1"><span class="node-label">practise</span><span class="node-title">Practice by domain</span><span class="node-sub">Every answer explained</span></li>
+            <li class="node" style="--i: 1"><span class="node-label">practice</span><span class="node-title">Practice by domain</span><span class="node-sub">Every answer explained</span></li>
             <li class="connector" aria-hidden="true"></li>
             <li class="node" style="--i: 2"><span class="node-label">mock</span><span class="node-title">Timed mock</span><span class="node-sub">Weighted like the outline</span></li>
             <li class="connector" aria-hidden="true"></li>
@@ -130,7 +136,7 @@
             <li class="node" style="--i: 4"><span class="node-label">repeat</span><span class="node-title">Flashcards</span><span class="node-sub">Drill the weak spots</span></li>
           </ol>
           <div class="flow-foot">
-            <p>CertWarmup: practise the way the exam is weighted, then fix what the review shows you missed.</p>
+            <p>CertWarmup: practice the way the exam is weighted, then fix what the review shows you missed.</p>
             <a class="btn btn-color" href="https://certwarmup.com">Open certwarmup.com <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
@@ -192,6 +198,7 @@
             <p class="feature-name">BrewSLM</p>
             <h3>Know if fine-tuning helps before you burn GPU hours</h3>
             <p>It first checks whether retrieval alone already does the job. After training, the verdict compares your model to the base on the same held-out rows and shows the noise band, so a lucky run does not pass as a win.</p>
+            <a class="text-link" href="https://github.com/TensorGreed/__SLM__">BrewSLM on GitHub <span aria-hidden="true">&rarr;</span></a>
           </div>
           <figure class="canvas feature-visual">
             <p class="mono-label">verdict / same test rows</p>
@@ -219,6 +226,7 @@
             <p class="feature-name">LSquarem</p>
             <h3>Every tool call has a policy, and a paper trail</h3>
             <p>Connect MCP servers through one gateway, set allow and deny rules per tool, and put a human approval in front of the risky ones. Golden runs replay in CI, and a failed replay blocks the release.</p>
+            <a class="text-link" href="https://github.com/TensorGreed/l2m">LSquarem on GitHub <span aria-hidden="true">&rarr;</span></a>
           </div>
           <figure class="canvas feature-visual">
             <p class="mono-label">tool policies</p>
@@ -264,10 +272,9 @@
             </a>
           </li>
           <li>
-            <!-- TODO_BREWSLM_COURSE_TITLE: replace the heading text below with the course title -->
             <a class="card course-card" href="https://www.udemy.com/course/fine-tuning-small-language-models-prove-the-gain/?referralCode=8E953947F3B732AAB415" style="--c: var(--brewslm)">
               <span class="course-eyebrow">Udemy course on BrewSLM</span>
-              <h3>TODO_BREWSLM_COURSE_TITLE</h3>
+              <h3>Fine-Tuning Small Language Models: Prove the Gain</h3>
               <span class="card-link">View on Udemy <span aria-hidden="true">&rarr;</span></span>
             </a>
           </li>
@@ -283,7 +290,7 @@
           <div class="closing-actions">
             <a class="btn btn-color" href="https://brewslm.com" style="--c: var(--brewslm)">Fine-tune with BrewSLM</a>
             <a class="btn btn-color" href="https://lsquarem.com" style="--c: var(--lsquarem)">Ship with LSquarem</a>
-            <a class="btn btn-color" href="https://certwarmup.com" style="--c: var(--certwarmup)">Practise on CertWarmup</a>
+            <a class="btn btn-color" href="https://certwarmup.com" style="--c: var(--certwarmup)">Practice on CertWarmup</a>
           </div>
         </div>
       </div>
