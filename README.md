@@ -33,13 +33,7 @@ GitHub Pages, source: branch `main`, folder `/ (root)`. Every push to `main` pub
 
 ## TODO placeholders
 
-Search for `TODO_` to find each one. Each sits on a single line in `index.html`, under an HTML comment that names it.
-
-| Placeholder | Where | Replace with |
-| --- | --- | --- |
-| `TODO_BREWSLM_COURSE_TITLE` | Courses section, second card heading | Title of the BrewSLM course |
-
-A LinkedIn link was left out of the footer for now; add it to the `footer-links` list when there is a page.
+None left. A LinkedIn link was left out of the footer for now; add it to the `footer-links` list when there is a page.
 
 ## Moving to www.tensorgreed.com later
 
