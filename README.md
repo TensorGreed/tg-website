@@ -37,12 +37,9 @@ Search for `TODO_` to find each one. Each sits on a single line in `index.html`,
 
 | Placeholder | Where | Replace with |
 | --- | --- | --- |
-| `TODO_LSQUAREM_UDEMY_URL` | Courses section, first card `href` | Udemy URL of "Production AI Agents with MCP: tools, approvals and testing" |
-| `TODO_BREWSLM_UDEMY_URL` | Courses section, second card `href` | Udemy URL of the BrewSLM course |
 | `TODO_BREWSLM_COURSE_TITLE` | Courses section, second card heading | Title of the BrewSLM course |
-| `TODO_LINKEDIN_URL` | Footer, LinkedIn link `href` | LinkedIn profile or page URL |
 
-Until they are filled in, those links point at a missing page and show the 404.
+A LinkedIn link was left out of the footer for now; add it to the `footer-links` list when there is a page.
 
 ## Moving to www.tensorgreed.com later
 
